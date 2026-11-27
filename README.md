@@ -1,0 +1,1 @@
+chrome extension to cycle between playing audio tabs... default shortcuts ctrl+shift+s and ctrl+shift+a, install extension by going to chrome://extensions , load unpacked, after putting these files into a directory on their own, navigating to the directory, and selecting that folder.
