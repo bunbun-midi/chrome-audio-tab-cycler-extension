@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio Tab Cycler</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    body {
+      width: 290px;
+      margin: 0;
+      padding: 18px;
+      font-family: system-ui, sans-serif;
+      font-size: 14px;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: 18px;
+    }
+
+    .shortcut-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 12px 0;
+    }
+
+    .shortcut {
+      padding: 5px 8px;
+      border: 1px solid #8886;
+      border-radius: 6px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 14px;
+      padding: 10px;
+      border: 0;
+      border-radius: 7px;
+      background: #2563eb;
+      color: white;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    p {
+      margin-bottom: 0;
+      font-size: 12px;
+      line-height: 1.5;
+      opacity: 0.75;
+    }
+
+    #error {
+      color: #d33;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Audio Tab Cycler</h1>
+
+  <div class="shortcut-row">
+    <span>Next audio tab</span>
+    <span id="next-shortcut" class="shortcut">Loading…</span>
+  </div>
+
+  <div class="shortcut-row">
+    <span>Previous audio tab</span>
+    <span id="previous-shortcut" class="shortcut">Loading…</span>
+  </div>
+
+  <button id="configure" type="button">Configure shortcuts</button>
+
+  <p>
+    Chrome requires shortcut changes to be made in its shortcut editor.
+    This button opens it directly.
+  </p>
+
+  <p id="error" role="alert" hidden></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

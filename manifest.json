@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Audio Tab Cycler",
+  "version": "1.1.0",
+  "description": "Cycle through tabs playing audio using configurable keyboard shortcuts.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Audio Tab Cycler",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "next-audio-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+A"
+      },
+      "description": "Switch to the next tab playing audio"
+    },
+    "previous-audio-tab": {
+      "description": "Switch to the previous tab playing audio"
+    }
+  }
+}
